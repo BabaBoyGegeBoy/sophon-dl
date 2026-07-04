@@ -20,3 +20,5 @@ pkg_version/
 # IDE
 .vscode/
 .idea/
+
+pkg_version_*.zip
