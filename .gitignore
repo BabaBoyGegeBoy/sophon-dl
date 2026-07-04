@@ -1,0 +1,22 @@
+# 输出目录
+output/
+*.exe
+
+# 表单与目录（运行时生成）
+download_form.txt
+catalog.txt
+verify_report.json
+
+# manifest 缓存
+.manifest_cache/
+
+# checkpoint
+.checkpoint.json
+.checkpoint.json.tmp
+
+# 数据源（独立仓库，不包含在本项目中）
+pkg_version/
+
+# IDE
+.vscode/
+.idea/
