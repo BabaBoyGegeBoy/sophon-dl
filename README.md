@@ -17,11 +17,18 @@ Sophon Chunk 下载器 —— 单 EXE 零依赖的米哈游游戏 chunk 下载�
 
 ### 1. 准备数据源
 
-将 `pkg_version` 仓库克隆到程序运行目录：
+将 `pkg_version` 数据源放到程序运行目录（与 `sophon-dl.exe` 同级）。
 
-```bash
-git clone https://github.com/orilights/pkg_version.git
-```
+**获取方式（任选其一）：**
+
+- **A. Git 克隆（推荐，后续可 git pull 更新）**
+  ```bash
+  git clone https://github.com/orilights/pkg_version.git
+  ```
+- **B. 在 Release 页面下载**
+  下载 `pkg_version_YYYYMMDD.zip` 并解压，将 `pkg_version` 文件夹放到程序同目录
+- **C. 在数据源仓库页面直接下载**
+  打开 https://github.com/orilights/pkg_version ，点 Code → Download ZIP，解压后改名 `pkg_version`
 
 目录结构：
 
